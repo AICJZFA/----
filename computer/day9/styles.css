@@ -1,0 +1,16 @@
+.card {
+  list-style: none;
+  padding: 0;
+}
+.card li {
+  border: 1px solid #aaa;
+  padding: 8px;
+  margin: 6px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+#notice {
+  color: red;
+  font-weight: bold;
+}
